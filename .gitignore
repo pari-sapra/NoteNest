@@ -1,0 +1,16 @@
+# Build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets - NEVER commit real credentials
+db.properties
+
+# Generated exports (keep the folder, ignore the files)
+exports/*
+!exports/.gitkeep

@@ -1,0 +1,12 @@
+NOTE "Java Collections"
+CATEGORY "Programming"
+TAGS "java" "collections"
+CONTENT "Collections store and manage groups of objects."
+
+NOTE "Producer Consumer"
+CATEGORY "Programming"
+TAGS "java" "threads"
+CONTENT "A producer adds work to a shared queue.\nA consumer takes work from it.\nwait() and notifyAll() coordinate them."
+
+NOTE "Quick Idea Without Category"
+CONTENT "Notes without a category or tags are allowed."

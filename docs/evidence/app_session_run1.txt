@@ -1,0 +1,678 @@
+==============================================================================
+                                  WELCOME TO
+
+                               N O T E N E S T
+                    Personal Knowledge Base & Smart Notes
+
+                            Java 17 | JDBC | MySQL
+==============================================================================
+
+[SUCCESS] Connected to MySQL. Tables are ready. Demo data was loaded.
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                  DASHBOARD
+==============================================================================
+   Total notes                : 10
+   Total categories           : 5
+   Total tags                 : 10
+   Saved old versions         : 2
+   Tags in use                : 10
+   Total note views           : 41
+   Notes without category     : 0
+   Notes without tags         : 0
+
+------------------------------------------------------------------------------
+ RECENTLY UPDATED NOTES
+------------------------------------------------------------------------------
+ID    Title                      Category         Tags                   Views
+------------------------------------------------------------------------------
+10    Exam Revision Plan         General Study    exam                   3    
+1     Java Inheritance           Programming      java, oop              7    
+9     Process Scheduling         Operating Sys... exam, os               2    
+8     Binary Search Tree Notes   Data Structures  dsa                    1    
+7     SQL Joins                  Databases        dbms, sql              2    
+
+------------------------------------------------------------------------------
+ FREQUENTLY USED TOPICS
+------------------------------------------------------------------------------
+   java               5 note(s)  #####
+   exam               3 note(s)  ###
+   sql                3 note(s)  ###
+   dbms               2 note(s)  ##
+   dsa                2 note(s)  ##
+
+------------------------------------------------------------------------------
+ NOTES PER CATEGORY
+------------------------------------------------------------------------------
+   Data Structures          1
+   Databases                2
+   General Study            1
+   Operating Systems        1
+   Programming              5
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                  ALL NOTES
+==============================================================================
+ID    Title                      Category         Tags                   Views
+------------------------------------------------------------------------------
+1     Java Inheritance           Programming      java, oop              7    
+2     Java Polymorphism          Programming      java, oop              5    
+3     Java Collections Overview  Programming      collections, dsa, java 4    
+4     Multithreading Basics      Programming      java, os, threads      3    
+5     JDBC Connectivity Steps    Programming      java, jdbc, sql        6    
+6     DBMS Normalization         Databases        dbms, exam, sql        8    
+7     SQL Joins                  Databases        dbms, sql              2    
+8     Binary Search Tree Notes   Data Structures  dsa                    1    
+9     Process Scheduling         Operating Sys... exam, os               2    
+10    Exam Revision Plan         General Study    exam                   3    
+Enter a note ID to open it (0 to go back): 
+------------------------------------------------------------------------------
+ NOTE #1
+------------------------------------------------------------------------------
+ID        : 1
+Title     : Java Inheritance
+Category  : Programming
+Tags      : java, oop
+Created   : 04 Dec 2026, 07:02
+Modified  : 11 Dec 2026, 07:02
+Views     : 8
+Content   :
+Inheritance lets a subclass reuse fields and methods of a superclass using the extends keyword. Java supports single inheritance for classes. Use super to call the parent constructor.
+
+------------------------------------------------------------------------------
+ RELATED NOTES
+------------------------------------------------------------------------------
+ID    Title                        Shared  Shared tags
+------------------------------------------------------------------------------
+2     Java Polymorphism            2       java, oop
+5     JDBC Connectivity Steps      1       java
+4     Multithreading Basics        1       java
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                 SEARCH NOTES
+==============================================================================
+Keyword (title, content, tag or category): 
+6 note(s) found for 'java':
+
+ID    Title                      Category         Tags                   Views
+------------------------------------------------------------------------------
+1     Java Inheritance           Programming      java, oop              8    
+3     Java Collections Overview  Programming      collections, dsa, java 4    
+2     Java Polymorphism          Programming      java, oop              5    
+5     JDBC Connectivity Steps    Programming      java, jdbc, sql        6    
+4     Multithreading Basics      Programming      java, os, threads      3    
+10    Exam Revision Plan         General Study    exam                   3    
+Enter a note ID to open it (0 to go back): 
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                 UPDATE NOTE
+==============================================================================
+Note ID to update: 
+ID        : 2
+Title     : Java Polymorphism
+Category  : Programming
+Tags      : java, oop
+Created   : 05 Dec 2026, 07:02
+Modified  : 05 Dec 2026, 07:02
+Views     : 5
+Content   :
+Polymorphism means one interface with many forms. Compile-time polymorphism is method overloading. Runtime polymorphism is method overriding resolved by the JVM using the actual object type.
+
+(Leave a field blank to keep its current value.)
+New title: Replace the content? (y/n): Change the category? (y/n): Change the tags? (y/n): 
+[SUCCESS] Note updated. Previous version saved (1 old version(s) in history).
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                 EDIT HISTORY
+==============================================================================
+Note ID: 
+------------------------------------------------------------------------------
+ CURRENT VERSION
+------------------------------------------------------------------------------
+Title    : Java Polymorphism (edited)
+Modified : 13 Dec 2026, 07:02
+Content  : Polymorphism means one interface with many forms. Compile-time polymorphism is method overloading. Runtime polymorphism is method overriding resolved by the JVM using the actual object type.
+
+------------------------------------------------------------------------------
+ PREVIOUS VERSIONS (1)
+------------------------------------------------------------------------------
+
+--- Version 1 ---
+Title   : Java Polymorphism
+Edited  : 13 Dec 2026, 07:02
+Content : Polymorphism means one interface with many forms. Compile-time polymorphism is method overloading. Runtime polymorphism is method overriding resolved by the JVM using the actual object type.
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                    EXPORT
+==============================================================================
+   1. Export one note to a .txt file
+   2. Backup ALL notes (producer-consumer threads, live progress)
+   3. File handling demo (byte streams vs character streams, StreamTokenizer)
+   0. Back
+Choice: Note ID to export: Folder (press Enter for 'exports'): 
+[SUCCESS] Note exported to: /home/claude/work/NoteNest/exports/note_1_java-inheritance.txt
+Show the exported file? (y/n): 
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                    EXPORT
+==============================================================================
+   1. Export one note to a .txt file
+   2. Backup ALL notes (producer-consumer threads, live progress)
+   3. File handling demo (byte streams vs character streams, StreamTokenizer)
+   0. Back
+Choice: Thread state before start : NEW
+Pipeline: BackupProducer --> NoteExportQueue(3) --> BackupConsumer
+
+   [##------------------] 1/10  (10%)  produced so far: 4
+   [####----------------] 2/10  (20%)  produced so far: 5
+   [######--------------] 3/10  (30%)  produced so far: 6
+   [########------------] 4/10  (40%)  produced so far: 7
+   [##########----------] 5/10  (50%)  produced so far: 8
+   [############--------] 6/10  (60%)  produced so far: 9
+   [##############------] 7/10  (70%)  produced so far: 10
+   [################----] 8/10  (80%)  produced so far: 10
+   [##################--] 9/10  (90%)  produced so far: 10
+   [####################] 10/10  (100%)  produced so far: 10
+Thread state after finish : TERMINATED
+
+[SUCCESS] Backup complete: 10 note(s) saved in /home/claude/work/NoteNest/exports/backup_20261213_070220
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                                    EXPORT
+==============================================================================
+   1. Export one note to a .txt file
+   2. Backup ALL notes (producer-consumer threads, live progress)
+   3. File handling demo (byte streams vs character streams, StreamTokenizer)
+   0. Back
+Choice: 
+------------------------------------------------------------------------------
+ FILE HANDLING DEMO
+------------------------------------------------------------------------------
+   1. Character stream (FileWriter) created : exports/file_demo/file_demo.txt
+   2. Read with FileReader (characters)     : 95
+   3. Read with FileInputStream (bytes)     : 98
+      -> 3 extra byte(s): some characters need 2-3 bytes in UTF-8.
+   4. Byte-stream copy created              : exports/file_demo/file_demo_copy.txt  (identical)
+   5. StreamTokenizer found                 : 14 words, 3 numbers
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                             EXPORT NOTES TO CSV
+==============================================================================
+File (press Enter for exports/notes_20261213_070221.csv): 
+[SUCCESS] 10 note(s) exported to: /home/claude/work/NoteNest/exports/notes_20261213_070221.csv
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                            IMPORT NOTES FROM CSV
+==============================================================================
+Expected columns: id,title,content,category,tags   (tags separated by ';')
+Try the sample file:  samples/import_sample.csv
+Import only ADDS new notes. Existing notes are never changed.
+CSV file path: 
+------------------------------------------------------------------------------
+ IMPORT REPORT
+------------------------------------------------------------------------------
+   Data rows read     : 9
+   Notes imported     : 5
+   Rows not imported  : 4
+      - line 8: Title cannot be empty.
+      - line 9: Content cannot be empty.
+      - line 10: Tag 'bad@tag' has invalid characters. Use letters, digits, space and + # . _ - only.
+      - line 12: duplicate of an earlier row in this file.
+
+[SUCCESS] 5 note(s) added to the database.
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                            IMPORT NOTES FROM CSV
+==============================================================================
+Expected columns: id,title,content,category,tags   (tags separated by ';')
+Try the sample file:  samples/import_sample.csv
+Import only ADDS new notes. Existing notes are never changed.
+CSV file path: 
+------------------------------------------------------------------------------
+ IMPORT REPORT
+------------------------------------------------------------------------------
+   Data rows read     : 9
+   Notes imported     : 0
+   Rows not imported  : 9
+      - line 8: Title cannot be empty.
+      - line 9: Content cannot be empty.
+      - line 10: Tag 'bad@tag' has invalid characters. Use letters, digits, space and + # . _ - only.
+      - line 12: duplicate of an earlier row in this file.
+      - 'Java Streams, Part 1' already exists in the database - skipped.
+      - 'Quote Test' already exists in the database - skipped.
+      - 'Multiline Note' already exists in the database - skipped.
+      - 'Unicode Note' already exists in the database - skipped.
+      - 'Streams Duplicate' already exists in the database - skipped.
+[INFO] No new notes were added.
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                         QUICK NOTE (StreamTokenizer)
+==============================================================================
+Format (CATEGORY and TAGS are optional):
+   NOTE "Java Collections"
+   CATEGORY "Programming"
+   TAGS "java" "collections"
+   CONTENT "Collections store and manage groups of objects."
+
+   1. Type or paste a quick note
+   2. Load quick notes from a text file (try samples/quick_note_sample.txt)
+   0. Back
+Choice: File path: 
+------------------------------------------------------------------------------
+ PARSED 3 NOTE(S)
+------------------------------------------------------------------------------
+   Title    : Java Collections
+   Category : Programming
+   Tags     : java, collections
+   Content  : Collections store and manage groups of objects.
+
+   Title    : Producer Consumer
+   Category : Programming
+   Tags     : java, threads
+   Content  : A producer adds work to a shared queue. A consumer takes ...
+
+   Title    : Quick Idea Without Category
+   Category : -
+   Tags     : -
+   Content  : Notes without a category or tags are allowed.
+
+Save to the database? (y/n): 
+[SUCCESS] 3 note(s) created with ID(s) [16, 17, 18].
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                         QUICK NOTE (StreamTokenizer)
+==============================================================================
+Format (CATEGORY and TAGS are optional):
+   NOTE "Java Collections"
+   CATEGORY "Programming"
+   TAGS "java" "collections"
+   CONTENT "Collections store and manage groups of objects."
+
+   1. Type or paste a quick note
+   2. Load quick notes from a text file (try samples/quick_note_sample.txt)
+   0. Back
+Choice: Quick note (type END on a new line to finish)
+[ERROR] Quick note, line 1: missing closing double quote.
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                            FREQUENTLY USED TOPICS
+==============================================================================
+   java              10 note(s)  ##########
+   exam               4 note(s)  ####
+   sql                3 note(s)  ###
+   collections        2 note(s)  ##
+   dbms               2 note(s)  ##
+   dsa                2 note(s)  ##
+   oop                2 note(s)  ##
+   os                 2 note(s)  ##
+   threads            2 note(s)  ##
+   jdbc               1 note(s)  #
+
+------------------------------------------------------------------------------
+ MOST VIEWED NOTES
+------------------------------------------------------------------------------
+ID    Title                      Category         Tags                   Views
+------------------------------------------------------------------------------
+1     Java Inheritance           Programming      java, oop              8    
+6     DBMS Normalization         Databases        dbms, exam, sql        8    
+5     JDBC Connectivity Steps    Programming      java, jdbc, sql        6    
+2     Java Polymorphism (edited) Programming      java, oop              5    
+3     Java Collections Overview  Programming      collections, dsa, java 4    
+
+------------------------------------------------------------------------------
+ STREAM REPORT: AVERAGE CONTENT LENGTH PER CATEGORY
+------------------------------------------------------------------------------
+   -                        45 characters
+   Data Structures          157 characters
+   Databases                168 characters
+   General Study            75 characters
+   Operating Systems        132 characters
+   Programming              127 characters
+
+------------------------------------------------------------------------------
+ STREAM REPORT: 3 LONGEST NOTES
+------------------------------------------------------------------------------
+   Java Polymorphism (edited)     190 characters
+   Java Inheritance               183 characters
+   SQL Joins                      178 characters
+
+------------------------------------------------------------------------------
+ STREAM REPORT: ALL TAGS IN USE
+------------------------------------------------------------------------------
+   collections, dbms, dsa, exam, java, jdbc, lambda, oop, os, sql, streams, threads
+
+------------------------------------------------------------------------------
+ RECENTLY OPENED IN THIS SESSION
+------------------------------------------------------------------------------
+   [1] Java Inheritance
+
+
+==============================================================================
+                            NOTENEST - SMART NOTES
+==============================================================================
+    1. Dashboard
+    2. Create New Note
+    3. View All Notes
+    4. Search Notes
+    5. Manage Categories
+    6. Manage Tags
+    7. Find Related Notes
+    8. View Edit History
+    9. Export Note / Backup All
+   10. Frequently Used Topics
+   11. Update Note
+   12. Delete Note
+   13. Export Notes to CSV
+   14. Import Notes from CSV
+   15. Quick Note (StreamTokenizer parser)
+   16. Exit
+==============================================================================
+Enter your choice (1-16): 
+==============================================================================
+                    Thank you for using NoteNest. Goodbye!
+==============================================================================

@@ -1,0 +1,111 @@
+?
+?? JUnit Platform Suite ?
+?? JUnit Jupiter ?
+?  ?? NoteServiceIntegrationTest ?
+?  ?  ?? exportThenImportRoundTripThroughDatabase() ?
+?  ?  ?? quickNoteParserIntegratesWithNoteService() ?
+?  ?  ?? createNoteFromDraftReturnsId() ?
+?  ?  ?? invalidNoteIsRejectedBeforeAnySql() ?
+?  ?  ?? sqlInjectionTextIsStoredAsPlainText() ?
+?  ?  ?? failedImportRollsBackEverything() ?
+?  ?  ?? importingTheSameFileTwiceAddsNothingTheSecondTime() ?
+?  ?  ?? successfulImportCreatesCategoriesAndTagsOnceCaseInsensitively() ?
+?  ?  ?? backupPipelineExportsNotesLoadedFromDatabase() ?
+?  ?  ?? csvImportAddsValidRowsReportsInvalidOnesAndNeverTouchesExistingNotes() ?
+?  ?  ?? createReadUpdateDeleteWithHistory() ?
+?  ?  ?? deleteOrUpdateMissingNoteThrowsCheckedException() ?
+?  ?? QuickNoteParserTest ?
+?  ?  ?? unknownKeywordAndStrayCharactersAreRejected() ?
+?  ?  ?? missingContentIsReportedWithLineNumber() ?
+?  ?  ?? missingTitleOrNoteKeywordIsReported() ?
+?  ?  ?? titleLengthBoundary() ?
+?  ?  ?? readerOverloadWorks() ?
+?  ?  ?? severalNotesInOneText() ?
+?  ?  ?? escapeSequencesGiveMultilineContent() ?
+?  ?  ?? emptyTagsAndDuplicateFieldsAreRejected() ?
+?  ?  ?? unquotedValueIsRejected() ?
+?  ?  ?? keywordsAreCaseInsensitiveAndFieldOrderIsFree() ?
+?  ?  ?? emptyInputIsRejected() ?
+?  ?  ?? parsesTheDocumentedFormatIntoANoteObject() ?
+?  ?  ?? tagsAreNormalisedAndDeduplicated() ?
+?  ?  ?? validationRulesFromInputValidatorApply() ?
+?  ?  ?? quotedStringsKeepSpacesCommasAndKeywordsInside() ?
+?  ?  ?? missingClosingQuoteIsDetectedWithItsLine() ?
+?  ?  ?? categoryAndTagsAreOptional() ?
+?  ?? NoteExportQueueTest ?
+?  ?  ?? closeWakesWaitingConsumerAndTakeReturnsNull() ?
+?  ?  ?? consumerWaitsOnEmptyQueueUntilProducerPuts() ?
+?  ?  ?? itemsComeOutInFifoOrder() ?
+?  ?  ?? producerWaitsOnFullQueueUntilConsumerTakes() ?
+?  ?  ?? interruptedWaitingConsumerStopsAndKeepsInterruptFlag() ?
+?  ?  ?? invalidCapacityIsRejected() ?
+?  ?  ?? putAfterCloseIsRejected() ?
+?  ?  ?? manyProducersAndConsumersLoseNothing() ?
+?  ?  ?? closedQueueStillDeliversRemainingItemsBeforeNull() ?
+?  ?? GenericUtilsTest ?
+?  ?  ?? upperBoundedWildcardReadsSubtypes() ?
+?  ?  ?? pairHoldsTwoDifferentTypes() ?
+?  ?  ?? lowerBoundedWildcardWritesIntoSupertypeList() ?
+?  ?  ?? maxOfUsesBoundedType() ?
+?  ?  ?? sortByValueDescKeepsTopNWithTieBreakByKey() ?
+?  ?? CsvServiceTest ?
+?  ?  ?? windowsLineEndingsBomAndBlankLinesAreHandled() ?
+?  ?  ?? missingRequiredHeaderThrowsInvalidNoteException() ?
+?  ?  ?? lastRowWithoutTrailingNewlineIsRead() ?
+?  ?  ?? boundaryTitleLength() ?
+?  ?  ?? exportQuotesCommasQuotesAndLineBreaks() ?
+?  ?  ?? plainFieldsAreNotQuoted() ?
+?  ?  ?? roundTripKeepsEveryTrickyCharacter() ?
+?  ?  ?? sqlLookingTextIsJustTextAtParseLevel() ?
+?  ?  ?? exportToFileWritesUtf8AndCreatesFolders() ?
+?  ?  ?? columnOrderAndOptionalColumnsAreFlexible() ?
+?  ?  ?? strayQuoteInsideUnquotedFieldIsRejected() ?
+?  ?  ?? multilineQuotedFieldKeepsLineBreaksAndReportsCorrectLaterLineNumbers() ?
+?  ?  ?? unterminatedQuoteRejectsThatRowOnly() ?
+?  ?  ?? sampleFileFromProjectBehavesAsDocumented() ?
+?  ?  ?? importReadsCategoryAndTagsAndIgnoresIdColumn() ?
+?  ?  ?? invalidRowsAreReportedNotThrown() ?
+?  ?  ?? headerOnlyFileGivesZeroRows() ?
+?  ?? SearchServiceTest ?
+?  ?  ?? searchIsCaseInsensitiveAcrossTitleTagAndCategory() ?
+?  ?  ?? relatedNotesAreRankedAndExcludeCurrentNote() ?
+?  ?? BackupPipelineTest ?
+?  ?  ?? failureToCreateFolderDoesNotHang() ?
+?  ?  ?? emptyListFinishesImmediately() ?
+?  ?  ?? allNotesAreExportedAndThreadsTerminate() ?
+?  ?  ?? mainThreadCanFollowProgressWithWaitNotify() ?
+?  ?  ?? cancelByInterruptStopsAllThreadsAndMarksFinished() ?
+?  ?  ?? oneBadNoteIsCountedAsFailureAndOthersContinue() ?
+?  ?? AnalyticsReportTest ?
+?  ?  ?? averageLengthPerCategoryIsGroupedAndSorted() ?
+?  ?  ?? distinctSortedTagsIgnoreCase() ?
+?  ?  ?? longestNotesAreSortedAndLimited() ?
+?  ?  ?? titlesInCategoryUsesFilterMapJoining() ?
+?  ?? InputValidatorTest ?
+?  ?  ?? parseTagsBlankGivesEmptyList() ?
+?  ?  ?? emptyTitleOrContentIsRejected() ?
+?  ?  ?? invalidTagIsRejected() ?
+?  ?  ?? parseTagsRemovesDuplicatesAndNormalises() ?
+?  ?? FileDemoServiceTest ?
+?     ?? bytesAreMoreThanCharactersBecauseOfUtf8() ?
+?     ?? streamTokenizerCountsWordsAndNumbers() ?
+?     ?? runDemoProducesIdenticalByteCopy() ?
+?     ?? exportServiceCharacterAndByteStreamsRoundTrip() ?
+?     ?? missingFileGivesIOException() ?
+?? JUnit Vintage ?
+
+Test run finished after 2066 ms
+[        13 containers found      ]
+[         0 containers skipped    ]
+[        13 containers started    ]
+[         0 containers aborted    ]
+[        13 containers successful ]
+[         0 containers failed     ]
+[        81 tests found           ]
+[         0 tests skipped         ]
+[        81 tests started         ]
+[         0 tests aborted         ]
+[        81 tests successful      ]
+[         0 tests failed          ]
+
+

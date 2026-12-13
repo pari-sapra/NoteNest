@@ -1,0 +1,6 @@
+# Copy this file to "db.properties" (same folder as pom.xml) and fill in your values.
+# db.properties is listed in .gitignore, so your password is never pushed to GitHub.
+# Alternatively set environment variables: NOTENEST_DB_URL, NOTENEST_DB_USER, NOTENEST_DB_PASSWORD
+db.url=jdbc:mysql://localhost:3306/notenest_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD_HERE

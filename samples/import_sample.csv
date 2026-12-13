@@ -1,0 +1,12 @@
+id,title,content,category,tags
+1,"Java Streams, Part 1","Streams process data in a pipeline: source, intermediate operations, terminal operation.",Programming,java;streams
+2,"Quote Test","She said ""lambdas are functions without names"" in class.",Programming,java;lambda
+3,"Multiline Note","Line one of the note.
+Line two of the note.
+Line three, with a comma.",General Study,exam
+4,"Unicode Note","Café notes: price ₹250 - naïve résumé.",General Study,
+5,,"This row has no title, so it will be rejected.",Programming,java
+6,"No Content Note",,Programming,java
+7,"Bad Tag Note","This row has an invalid tag character.",Programming,"java;bad@tag"
+8,"Streams Duplicate","Streams process data in a pipeline: source, intermediate operations, terminal operation.",Programming,java
+9,"Java Streams, Part 1","Streams process data in a pipeline: source, intermediate operations, terminal operation.",Programming,java
